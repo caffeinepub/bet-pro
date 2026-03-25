@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/assets/fonts/Satoshi.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* BetPro dark theme tokens — OKLCH raw L C H */
+    --background: 0.148 0.012 255;
+    --foreground: 0.94 0.01 255;
+    --card: 0.192 0.015 255;
+    --card-foreground: 0.94 0.01 255;
+    --popover: 0.192 0.015 255;
+    --popover-foreground: 0.94 0.01 255;
+    --primary: 0.72 0.19 150;
+    --primary-foreground: 0.1 0.01 255;
+    --secondary: 0.26 0.018 255;
+    --secondary-foreground: 0.94 0.01 255;
+    --muted: 0.22 0.015 255;
+    --muted-foreground: 0.56 0.01 255;
+    --accent: 0.72 0.19 150;
+    --accent-foreground: 0.1 0.01 255;
+    --destructive: 0.62 0.22 25;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.28 0.015 255;
+    --input: 0.22 0.015 255;
+    --ring: 0.72 0.19 150;
+    --chart-1: 0.72 0.19 150;
+    --chart-2: 0.6 0.118 184;
+    --chart-3: 0.769 0.188 70;
+    --chart-4: 0.627 0.265 304;
+    --chart-5: 0.645 0.246 16;
+    --sidebar: 0.11 0.012 255;
+    --sidebar-foreground: 0.94 0.01 255;
+    --sidebar-primary: 0.72 0.19 150;
+    --sidebar-primary-foreground: 0.1 0.01 255;
+    --sidebar-accent: 0.18 0.015 255;
+    --sidebar-accent-foreground: 0.94 0.01 255;
+    --sidebar-border: 0.24 0.015 255;
+    --sidebar-ring: 0.72 0.19 150;
+    /* Semantic BetPro colors */
+    --green: 0.72 0.19 150;
+    --green-dim: 0.55 0.14 150;
+    --odds-bg: 0.245 0.018 255;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Satoshi", "General Sans", system-ui, sans-serif;
+  }
+}
